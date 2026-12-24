@@ -1,0 +1,10 @@
+---
+description: WireLite must be developed one documented phase at a time
+alwaysApply: true
+---
+
+# 分阶段开发
+
+- 以 `doc/Go-WireGuard-Manager 轻量版开发任务.md` 为范围来源。
+- 每次只完成文档中的当前阶段，完成后给出运行方法和验收标准。
+- 未经确认，不进入下一阶段，也不提前实现后续功能。

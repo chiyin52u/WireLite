@@ -1,0 +1,21 @@
+# WireLite production configuration. Management UI listens on all interfaces.
+server:
+  host: 0.0.0.0
+  port: 8080
+database:
+  path: /var/lib/wirelite/wirelite.db
+log:
+  level: info
+admin:
+  password: ""
+wireguard:
+  interface: wg0
+  listen_port: 51820
+  network: 10.8.0.0/24
+  server_address: 10.8.0.1
+  endpoint: ""
+  dns: 1.1.1.1
+  allowed_ips: 0.0.0.0/0
+  persistent_keepalive: 25
+backup:
+  dir: /var/lib/wirelite/backups

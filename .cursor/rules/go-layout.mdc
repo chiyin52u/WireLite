@@ -1,0 +1,14 @@
+---
+description: Go package responsibilities for WireLite
+globs: **/*.go
+alwaysApply: false
+---
+
+# Go 分层
+
+- `api` 只处理 HTTP 入参、出参和路由。
+- `service` 放业务逻辑。
+- `wireguard` 放 WireGuard 操作。
+- `database` 放 SQLite 访问。
+- `config` 放配置读取与校验。
+- `main` 负责组装依赖、启动和优雅退出。

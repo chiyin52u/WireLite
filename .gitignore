@@ -1,0 +1,12 @@
+/data/
+*.db
+*.db-journal
+/wirelite
+/wirelite.exe
+/bin/
+/config.yaml
+.idea/
+.vscode/
+*.log
+web/node_modules/
+/release/

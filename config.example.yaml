@@ -1,0 +1,21 @@
+# WireLite configuration. Management UI binds to localhost by default.
+server:
+  host: 127.0.0.1
+  port: 8080
+database:
+  path: data/wirelite.db
+log:
+  level: info
+admin:
+  password: change-me
+wireguard:
+  interface: wg0
+  listen_port: 51820
+  network: 10.8.0.0/24
+  server_address: 10.8.0.1
+  endpoint: vpn.example.com
+  dns: 1.1.1.1
+  allowed_ips: 0.0.0.0/0
+  persistent_keepalive: 25
+backup:
+  dir: data/backups

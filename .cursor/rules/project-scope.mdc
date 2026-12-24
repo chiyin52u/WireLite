@@ -1,0 +1,12 @@
+---
+description: WireLite product scope and forbidden extras
+alwaysApply: true
+---
+
+# 项目范围
+
+- 只做三个模块：客户端管理、流量统计、基础设置。
+- 不做 Dashboard 首页、多服务器、复杂权限、CPU/内存监控、复杂日志中心。
+- 不用 Docker、Redis、MySQL。
+- 保持目录简单：`api`、`service`、`wireguard`、`database`、`config`、`web`、`deploy`。
+- 禁止通过不受限制的 Shell 命令执行系统操作。

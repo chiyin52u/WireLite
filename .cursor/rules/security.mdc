@@ -1,0 +1,12 @@
+---
+description: WireLite security constraints for management and WireGuard data
+alwaysApply: true
+---
+
+# 安全
+
+- 管理接口必须鉴权。本地开发默认仅本机访问；云服务器安装包默认监听 `0.0.0.0`，保证公网 IP 可打开管理页。
+- 客户端私钥安全保存，禁止写入普通日志。
+- 修改 WireGuard 配置前先备份。
+- 禁用客户端时必须同步从运行中的 WireGuard 接口移除 Peer。
+- 正确处理流量计数器重置和程序重启。
