@@ -77,6 +77,7 @@ func pack() error {
 		{filepath.Join(root, "deploy", "wirelite.service"), filepath.Join(packageDir, "wirelite.service")},
 		{filepath.Join(root, "deploy", "config.yaml"), filepath.Join(packageDir, "config.yaml")},
 		{filepath.Join(root, "doc", "安装说明.md"), filepath.Join(packageDir, "安装说明.md")},
+		{filepath.Join(root, "LICENSE"), filepath.Join(packageDir, "LICENSE")},
 	}
 	for _, item := range copies {
 		if err := copyFile(item[0], item[1]); err != nil {
