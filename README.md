@@ -67,7 +67,13 @@ go build -o wirelite.exe .
 
 ## 安装到 Ubuntu 服务器
 
-普通使用可以直接下载 GitHub Release 中的安装包，按 [云服务器安装说明](doc/安装说明.md) 操作。
+在 Ubuntu 22.04 / 24.04 服务器上，用 root 或 `sudo` 执行下面这一条即可下载并安装：
+
+```bash
+sudo bash -c 'set -euo pipefail; apt-get update; apt-get install -y curl unzip ca-certificates; tmp=$(mktemp -d); curl -fsSL -o "$tmp/wirelite.zip" http://cdn.vshangweb.com/wirelite.zip; unzip -o "$tmp/wirelite.zip" -d "$tmp"; cd "$tmp/wirelite"; bash install.sh'
+```
+
+也可以下载 GitHub Release 中的安装包，按 [云服务器安装说明](doc/安装说明.md) 操作。
 
 如果要从源码生成安装包，需要本机已安装 Go 和 Node.js。在项目根目录执行：
 
